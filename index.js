@@ -93,3 +93,14 @@ function exponent(base, power) {
 console.log("2^3:", exponent(2, 3));    // 8
 console.log("5^2:", exponent(5, 2));    // 25
 console.log("4^-1:", exponent(4, -1));  // 0.25
+
+// Función para calcular raíz cuadrada
+function sqrt(n) {
+    return Math.sqrt(n);
+}
+
+// Ejemplos
+console.log("√9:", sqrt(9));      // 3
+console.log("√16:", sqrt(16));    // 4
+console.log("√2:", sqrt(2));      // 1.4142...
+console.log("√0:", sqrt(0));      // 0
