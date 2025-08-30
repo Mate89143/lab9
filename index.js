@@ -44,3 +44,41 @@ console.log("División de 15 y 3:", divide(15, 3));
 console.log("División de 10 y 2:", divide(10, 2));
 console.log("División de 7 y 2:", divide(7, 2));
 
+// Función para calcular el factorial de un número
+function factorial(n) {
+    // Validar que el parámetro sea un número
+    if (typeof n !== 'number') {
+        throw new Error('El parámetro debe ser un número');
+    }
+    
+    // Validar que sea un número entero
+    if (!Number.isInteger(n)) {
+        throw new Error('El número debe ser entero');
+    }
+    
+    // Validar que no sea negativo
+    if (n < 0) {
+        throw new Error('No existe factorial de números negativos');
+    }
+    
+    // Casos base
+    if (n === 0 || n === 1) {
+        return 1;
+    }
+    
+    // Calcular factorial iterativamente
+    let result = 1;
+    for (let i = 2; i <= n; i++) {
+        result *= i;
+    }
+    return result;
+}
+
+// Ejemplos de uso
+try {
+    console.log("Factorial de 5:", factorial(5));    // 120
+    console.log("Factorial de 0:", factorial(0));    // 1
+    console.log("Factorial de 3:", factorial(3));    // 6
+    console.log("Factorial de 1:", factorial(1));    // 1
+    console.log("Factorial de 6:", factorial(6));    // 720
+    console.log("Factorial de 10:", factorial(10));  // 3628800
