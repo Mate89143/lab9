@@ -32,3 +32,15 @@ console.log("Multiplicación de 5 y 4:", multiply(5, 4));
 console.log("Multiplicación de 7 y 3:", multiply(7, 3));
 console.log("Multiplicación de 8 y 0:", multiply(8, 0));
 console.log("Multiplicación de -6 y 5:", multiply(-6, 5));
+
+// Función para dividir dos números
+function divide(a, b) {
+    return a / b;
+}
+
+// Ejemplos de uso
+console.log("División de 20 y 4:", divide(20, 4));
+console.log("División de 15 y 3:", divide(15, 3));
+console.log("División de 10 y 2:", divide(10, 2));
+console.log("División de 7 y 2:", divide(7, 2));
+
