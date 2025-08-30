@@ -82,3 +82,14 @@ try {
     console.log("Factorial de 1:", factorial(1));    // 1
     console.log("Factorial de 6:", factorial(6));    // 720
     console.log("Factorial de 10:", factorial(10));  // 3628800
+}
+
+// Función para calcular exponente
+function exponent(base, power) {
+    return Math.pow(base, power);
+}
+
+// Ejemplos
+console.log("2^3:", exponent(2, 3));    // 8
+console.log("5^2:", exponent(5, 2));    // 25
+console.log("4^-1:", exponent(4, -1));  // 0.25
